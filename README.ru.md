@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="hardware/bom.ru.md">Закупка</a> ·
-  <a href="https://alekswolf.github.io/kryakva/docs/assembly/index.ru.html">Инструкция сборки</a> ·
+  <a href="https://axsystemshq.github.io/kryakva/docs/assembly/index.ru.html">Инструкция сборки</a> ·
   <a href="hardware/wiring.ru.md">Подключение</a> ·
   <a href="software/zero_setup.ru.md">Настройка Zero</a> ·
   <a href="training/policies/README.ru.md">Политики</a> ·
@@ -73,7 +73,7 @@ docs/datasheets/           документы производителей
 1. Закупка — [hardware/bom.md](hardware/bom.ru.md), PCB — [hardware/power_board](hardware/power_board/README.ru.md), кабели — [hardware/cables.md](hardware/cables.ru.md).
 2. Печать — [print/](print/README.ru.md), список деталей — [cad/parts.md](cad/parts.ru.md).
 3. ID и ноль серв — [hardware/servo_setup.md](hardware/servo_setup.ru.md).
-4. Сборка — [инструкция сборки](https://alekswolf.github.io/kryakva/docs/assembly/index.ru.html), подключение — [hardware/wiring.md](hardware/wiring.ru.md).
+4. Сборка — [инструкция сборки](https://axsystemshq.github.io/kryakva/docs/assembly/index.ru.html), подключение — [hardware/wiring.md](hardware/wiring.ru.md).
 5. Zero 3W — [software/zero_setup.md](software/zero_setup.ru.md).
 
 ## Обучение

@@ -57,7 +57,7 @@
 
 ## Крепёж
 
-Винты M2 — под шестигранник, если не сказано иное. Раскладка по стыкам — в [инструкции сборки](https://alekswolf.github.io/kryakva/docs/assembly/index.ru.html).
+Винты M2 — под шестигранник, если не сказано иное. Раскладка по стыкам — в [инструкции сборки](https://axsystemshq.github.io/kryakva/docs/assembly/index.ru.html).
 
 | Крепёж | Шт. |
 |---|---|

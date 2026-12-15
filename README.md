@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="hardware/bom.md">Bill of materials</a> ·
-  <a href="https://alekswolf.github.io/kryakva/docs/assembly/index.html">Assembly guide</a> ·
+  <a href="https://axsystemshq.github.io/kryakva/docs/assembly/index.html">Assembly guide</a> ·
   <a href="hardware/wiring.md">Wiring</a> ·
   <a href="software/zero_setup.md">Zero setup</a> ·
   <a href="training/policies/README.md">Policies</a> ·
@@ -73,7 +73,7 @@ docs/datasheets/           manufacturer documents
 1. Purchasing — [hardware/bom.md](hardware/bom.md), PCB — [hardware/power_board](hardware/power_board/README.md), cables — [hardware/cables.md](hardware/cables.md).
 2. Printing — [print/](print/README.md), parts list — [cad/parts.md](cad/parts.md).
 3. Servo ID and zero — [hardware/servo_setup.md](hardware/servo_setup.md).
-4. Assembly — [assembly guide](https://alekswolf.github.io/kryakva/docs/assembly/index.html), wiring — [hardware/wiring.md](hardware/wiring.md).
+4. Assembly — [assembly guide](https://axsystemshq.github.io/kryakva/docs/assembly/index.html), wiring — [hardware/wiring.md](hardware/wiring.md).
 5. Zero 3W — [software/zero_setup.md](software/zero_setup.md).
 
 ## Training
